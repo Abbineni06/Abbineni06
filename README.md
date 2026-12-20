@@ -7,10 +7,12 @@ I build reliable Java backend systems, relational data models, and AI-assisted w
 ---
 
 ### Core Stack
-- **Languages:** Java (Core Java, OOP), SQL, JavaScript, HTML5, CSS3
-- **Backend:** Spring Boot, Spring MVC, Spring AI, JDBC, JPA/Hibernate, REST APIs
-- **Databases:** Oracle SQL, MySQL (Stored Procedures, Joins, Subqueries)
-- **Frontend & Tools:** React, TypeScript, Tailwind CSS, Bootstrap, Git, Maven, JUnit 5
+- **Programming Languages:** Java (Core Java & OOP), SQL, JavaScript, HTML5, CSS3
+- **Backend Development:** Spring Boot, Spring MVC, JDBC, REST APIs, Apache Tomcat
+- **Databases:** Oracle SQL, MySQL (Stored Procedures, Joins & Subqueries)
+- **Frontend Technologies:** TypeScript, Bootstrap, JSP / JSTL
+- **Development Tools:** Git & GitHub, Maven, JUnit 5, Log4j2
+- **AI & Emerging Interests:** Spring AI, LLM API Integration, AI-Assisted Development, Generative AI Workflows
 
 ### Featured Projects
 | Project | Stack | Description |
